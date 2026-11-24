@@ -1,6 +1,6 @@
 # Guidance for AI-Powered GPU Capacity Planning on AWS
 
-> **Disclaimer:** Before using this solution, you should consider conducting your own independent assessment to ensure that your use would comply with your own specific security and quality control practices and standards, as well as the laws, rules, and regulations that govern you and your content.
+> **Disclaimer:** Before using this solution, you should consider conducting your own independent assessment to ensure that your use case would comply with your own specific security and quality control practices and standards, as well as the laws, rules, and regulations that govern you and your content.
 
 An AI agent built on **Amazon Bedrock** that performs **capacity risk assessment** for GPU inference and training workloads on Amazon SageMaker AI and Amazon EC2. It thinks like a senior capacity planner, not just checking data, but scoring deployment confidence deterministically and recommending capacity strategies.
 
